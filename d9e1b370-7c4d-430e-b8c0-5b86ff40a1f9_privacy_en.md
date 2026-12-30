@@ -1,6 +1,6 @@
 # Privacy Policy — Aura PDF
 
-**Last Updated:** May 5, 2026
+**Last Updated:** December 30, 2026
 **Developer:** NEXRAVEN INNOVATIONS
 **Contact:** contact@nexraven.net
 
@@ -8,9 +8,9 @@
 
 ## 1. Introduction
 
-Aura PDF ("the App") is a local document utility that converts, merges, and processes PDF and image files entirely on your device. This Privacy Policy explains what information we collect, how we use it, and the controls available to you.
+Aura PDF ("the App") is a local document utility for Android, iOS, and iPadOS that converts, merges, and processes PDF and image files entirely on your device. This Privacy Policy explains what information we collect, how we use it, and the controls available to you across all supported platforms.
 
-By using Aura PDF, you agree to the practices described below. You can review and update your consent preferences at any time from **Settings → Data & Privacy → Privacy Consent**.
+By using Aura PDF, you agree to the practices described below. You can review and update your consent preferences at any time from **Settings → Data & Privacy** (iOS/iPadOS) or **Settings → Data & Privacy → Privacy Consent** (Android).
 
 ---
 
@@ -18,7 +18,7 @@ By using Aura PDF, you agree to the practices described below. You can review an
 
 > **All document processing happens on your device. Your files are never uploaded to any server.**
 
-Whether you are online or offline, the conversion, merging, and pagination engines operate 100% locally. We have no access to your documents, their contents, or their filenames.
+Whether you are online or offline, the conversion, merging, and pagination engines operate 100% locally. Files you open through the system picker are processed strictly on-device. We have no access to your documents, their contents, or their filenames.
 
 ---
 
@@ -65,7 +65,7 @@ We assign each installation a randomly generated, opaque anonymous identifier. T
 
 #### d) User Feedback
 
-If you voluntarily submit feedback via **Settings → About → Rate Us**, the following data is recorded:
+If you voluntarily submit feedback via **Settings → About → Send Feedback** (iOS/iPadOS) or **Settings → About → Rate Us** (Android), the following data is recorded:
 
 - Timestamp (UTC)
 - App version string
@@ -77,15 +77,26 @@ Feedback is **entirely voluntary**. No feedback is collected silently or without
 
 ---
 
-## 4. Advertising
+## 4. Advertising & Tracking
 
-Aura PDF displays advertisements when the device is online.
+Aura PDF displays advertisements when the device is online to support the free availability of the App.
 
-- **App Open ads** may appear on cold launch and eligible foreground returns.
-- **Interstitial ads** are shown after a successful file export/save action.
+- **Banner ads** may appear on the Dashboard on iOS and iPadOS.
+- **App Open ads** may appear on cold launch and eligible foreground returns on Android.
+- **Interstitial ads** are shown after a successful file export/save action, or on the success screen after a completed conversion, merge, or edit.
 - **When you are offline, all ads are completely suppressed** — no ad network calls are made.
 
-Advertising data collection is governed by the Google User Messaging Platform (UMP) consent framework. In regulated regions (e.g. the EEA), you will be presented with a consent form that controls how Google may collect and use data for advertising purposes. When ads are shown, Google may collect your device ID (advertising ID) for tracking purposes so that we can show you relevant, personalised ads. You can review and update these preferences at any time from **Settings → Data & Privacy → Privacy Consent**.
+### 4.1 Advertising Identifiers & Personalisation
+
+- **Android:** When ads are shown, Google may collect your device advertising ID for tracking purposes so that relevant, personalised ads can be displayed, subject to your consent preferences.
+- **iOS / iPadOS (App Tracking Transparency):** Advertising identifiers such as Apple's Identifier for Advertisers (IDFA) are accessed **only** if you allow tracking through Apple's App Tracking Transparency (ATT) prompt. Before Apple's prompt is shown, Aura PDF displays a neutral explanation that ads keep the App free and that every feature remains available if you decline. Declining ATT does not disable any PDF feature; non-personalised ads may still be shown when online. You can change this permission at any time in **iOS Settings → Privacy & Security → Tracking → Aura PDF**.
+
+### 4.2 Google User Messaging Platform (UMP)
+
+Advertising data collection in regulated regions (e.g. the EEA) is governed by the Google User Messaging Platform (UMP) consent framework. Where required, Google's UMP consent form is presented before personalised advertising or measurement is initialised.
+
+- On iOS and iPadOS, if the UMP form times out or cannot be loaded, Aura PDF conservatively assumes no consent and does not collect analytics or request ads until consent is resolved.
+- You can review and update your advertising consent preferences at any time from **Settings → Data & Privacy → Manage Ad & Analytics Consent** (iOS/iPadOS) or **Settings → Data & Privacy → Privacy Consent** (Android).
 
 Google's privacy policy governs any data they collect: [https://policies.google.com/privacy](https://policies.google.com/privacy)
 
@@ -95,7 +106,7 @@ Google's privacy policy governs any data they collect: [https://policies.google.
 
 On first launch, a **Telemetry Consent screen** is presented before you continue into the main app flow. You must make an explicit choice before proceeding — no consent is assumed.
 
-You can review and update these preferences at any time from **Settings → Data & Privacy → Privacy Consent**.
+You can review and update these preferences at any time from **Settings → Data & Privacy** (iOS/iPadOS) or **Settings → Data & Privacy → Privacy Consent** (Android).
 
 | Consent Flag    | Default | What It Controls                                                    |
 | --------------- | ------- | ------------------------------------------------------------------- |
@@ -108,9 +119,9 @@ Both flags default to **off (denied)**. You choose via three explicit actions:
 - **Save My Choices** — saves the current toggle state (any combination, including all off).
 - **Reject All** — disables both flags.
 
-No option is required. You may reject all and use every feature of the app without restriction. Changing any flag takes effect immediately — no restart required.
+No option is required. You may reject all and use every feature of the App without restriction. Changing any flag takes effect immediately — no restart required.
 
-In addition, if you are in a regulated region (e.g. the EEA), the Google User Messaging Platform (UMP) consent form will be presented to manage advertising-related data collection separately. This is handled by Google's SDK and is independent of the two telemetry toggles above.
+In addition, regional advertising consent (Google UMP) and iOS/iPadOS tracking permission (ATT) are managed separately from the two telemetry toggles above.
 
 ---
 
@@ -125,7 +136,7 @@ Aura PDF monitors your network state continuously. When your device goes offline
 
 ---
 
-## 7. Data Storage & Retention
+## 7. Data Storage, Local Files & Retention
 
 | Data Type                   | Storage Location                 | Retention                                 |
 | --------------------------- | -------------------------------- | ----------------------------------------- |
@@ -137,15 +148,34 @@ Aura PDF monitors your network state continuously. When your device goes offline
 | Crash reports               | Our analytics provider's servers | Per our provider's data retention policy  |
 | Feedback submissions        | Our servers                      | Retained for product improvement purposes |
 
+### On-Device Exported Files
+
+- On **iOS and iPadOS**, exported PDFs and images are stored in the App's Documents directory under `AuraPDF/`, which can be accessed through the Apple Files app (**On My iPhone / On My iPad → Aura PDF**) when file sharing is enabled.
+- On **Android**, exported files are saved to the location you select on your device.
+- Removing the App deletes app-local preferences and on-device files stored within the App's sandbox, subject to operating system backup behaviour.
+
 No user data is sold to third parties.
 
 ---
 
-## 8. Third-Party Services
+## 8. Third-Party Services & App Stores
 
-Aura PDF uses third-party services provided by **Google LLC** to support analytics, crash reporting, and advertising. These services process data under Google's privacy policy: [https://policies.google.com/privacy](https://policies.google.com/privacy). We ensure that any data shared with these services is anonymised and limited to what is strictly necessary.
+### 8.1 Google & Firebase Services
 
-Google may collect data through our advertising integration in accordance with their privacy policy. Advertising data collection is managed through the Google User Messaging Platform (UMP) consent framework in regulated regions.
+Aura PDF uses third-party services provided by **Google LLC** to support advertising, opt-in analytics, opt-in crash reporting, feedback storage, and app integrity, including:
+
+- **Google AdMob** and **Google UMP** — for advertising and regional ad consent
+- **Firebase Analytics** — for anonymised usage analytics (opt-in only)
+- **Firebase Crashlytics** — for crash and error reporting (opt-in only)
+- **Firebase Authentication** — for anonymous, non-identifying device correlation
+- **Firebase Firestore** — for storing voluntary feedback submissions
+- **Firebase App Check** — for device attestation and abuse prevention (production iOS/iPadOS builds use Apple's App Attest; development builds use a debug provider)
+
+These services may process device model, OS version, app version, anonymous identifiers, and crash diagnostics subject to your in-app consent choices and Google's privacy policy: [https://policies.google.com/privacy](https://policies.google.com/privacy). We ensure that any data shared with these services is anonymised and limited to what is strictly necessary.
+
+### 8.2 Apple App Store & Google Play
+
+App distribution, ratings, reviews, and any future in-app purchases or subscriptions are handled directly by **Apple** (App Store) or **Google** (Google Play). Aura PDF does not receive your Apple Account or Google Account details.
 
 ---
 
@@ -159,7 +189,7 @@ Aura PDF is not directed at children under the age of 13. We do not knowingly co
 
 - All document processing is performed **locally on your device** — your files are never transmitted over a network.
 - On-device preferences are protected by the operating system's application sandbox.
-- Analytics and crash data are transmitted over encrypted (HTTPS) connections.
+- Analytics, crash reports, and feedback data are transmitted over encrypted (HTTPS) connections.
 - We do not operate any servers that store raw user files.
 
 ---
@@ -170,7 +200,7 @@ Depending on your jurisdiction, you may have the right to:
 
 - **Access** the data we hold about you (limited to anonymous feedback submissions)
 - **Delete** your data — contact us at **contact@nexraven.net** to request deletion of your feedback submission
-- **Withdraw consent** at any time via **Settings → Data & Privacy → Privacy Consent**
+- **Withdraw consent** at any time via **Settings → Data & Privacy** (iOS/iPadOS), **Settings → Data & Privacy → Privacy Consent** (Android), or **iOS Settings → Privacy & Security → Tracking → Aura PDF**
 - **Object to analytics** collection by disabling Analytics consent
 
 ---
